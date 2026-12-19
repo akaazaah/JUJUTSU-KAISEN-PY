@@ -1,0 +1,101 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "mirror": true,
+    "warmup_frames": 6
+  },
+  "inference": {
+    "width": 640,
+    "mask_smoothing": 0.68,
+    "mask_threshold": 0.48,
+    "mask_softness": 0.12,
+    "feather_blur": 3.0,
+    "hand_every_n": 1,
+    "min_person_ratio": 0.004
+  },
+  "background": {
+    "capture_on_start": true,
+    "countdown": 3.0,
+    "capture_frames": 28,
+    "median_window": 45
+  },
+  "hand_seal": {
+    "hold_seconds": 0.25,
+    "cooldown_seconds": 0.8,
+    "release_seconds": 0.18,
+    "max_palm_gap": 3.4,
+    "max_tip_gap": 2.6,
+    "max_height_gap": 1.8,
+    "min_confidence": 0.25,
+    "chest_band": [0.14, 0.94],
+    "center_band": [0.10, 0.90]
+  },
+  "transition": {
+    "flash_seconds": 0.15,
+    "black_seconds": 0.20,
+    "crow_seconds": 0.95,
+    "crow_video": true,
+    "crow_scale": 1.85,
+    "crow_offset_y": 0.0,
+    "crow_key_lo": 34.0,
+    "crow_key_hi": 106.0,
+    "crow_segment": null,
+    "shake_px": 9.0,
+    "shake_deg": 0.35,
+    "shake_seconds": 0.55,
+    "particles": {
+      "smoke": 0,
+      "feathers": 60,
+      "crows": 0,
+      "ink": 0
+    },
+    "fallback_particles": {
+      "smoke": 70,
+      "feathers": 160,
+      "crows": 20,
+      "ink": 120
+    }
+  },
+  "sharingan": {
+    "enabled": true,
+    "charge_glow": true,
+    "glow_seconds": 0.9
+  },
+  "hotkeys": {
+    "global": false
+  },
+  "renderer": {
+    "enabled": true,
+    "capacity": 2600,
+    "seed": 7
+  },
+  "virtual_camera": {
+    "enabled": true,
+    "device": null,
+    "print_fps": false
+  },
+  "preview": {
+    "window": "Crow Jutsu Cam",
+    "scale": 1.0,
+    "show_landmarks": false,
+    "status_bar": 62
+  },
+  "audio": {
+    "enabled": true,
+    "disappear": "assets/sfx/crow_out.wav",
+    "appear": "assets/sfx/crow_in.wav",
+    "volume": 0.8
+  },
+  "paths": {
+    "models_dir": "assets/models",
+    "hand_model": "hand_landmarker.task",
+    "face_model": "face_landmarker.task",
+    "crow_model": "crow.obj",
+    "crow_video": "assets/crow_dispersion_clean.mp4",
+    "segment_model": "selfie_segmenter.tflite",
+    "output_dir": "outputs"
+  }
+}
